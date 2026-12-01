@@ -11,7 +11,7 @@ description: Tạo mẫu bình giữ nhiệt Style 1 hoặc Style 2, gồm mocku
 
 - `images/anh-phoi-mau/` chứa ảnh phôi gốc theo mã Style 1 hoặc Style 2.
 - `images/anh-tham-chieu/` chứa ảnh phong cách và ảnh tỷ lệ đã duyệt.
-- `images/output/` chứa một thư mục cho mỗi sản phẩm theo mẫu `<phoi>-<kieu-in>-<ten-san-pham>`. Dùng `style1` hoặc `style2` cho phôi, `360` cho kiểu quấn vô cực hoặc `2-mat` cho hai mặt riêng. Ví dụ `style1-360-xuan-sum-vay` và `style2-2-mat-an-nhien`. Viết tên thường, bỏ dấu và dùng gạch nối.
+- Lưu mỗi bộ trong `images/output/<phoi>/<ten-san-pham>/`. Chọn `style1` hoặc `style2` cho thư mục phôi. Tên bộ viết thường, bỏ dấu và dùng gạch nối, ví dụ `images/output/style1/xuan-sum-vay/`. Nếu cần giữ hai bản cùng tên trong cùng phôi, thêm hậu tố phiên bản hoặc kiểu in để phân biệt.
 - Mỗi bộ mới có khoảng ba mockup 1200 × 1200 px, ưu tiên ảnh tổng quan, góc trước và góc sau. Lưu file in PNG 300 ppi cạnh mockup và tạo một file `mo-ta-san-pham.txt` UTF-8 gồm tên sản phẩm, mô tả, tiêu đề SEO, mô tả SEO và đường dẫn SEO. Chỉ đưa thông số và tính năng có căn cứ vào nội dung đăng bán.
 - Trong mô tả sản phẩm, giải thích ý nghĩa họa tiết, thông điệp của mẫu và dịp tặng phù hợp. Viết mô tả SEO ngắn theo cùng ý. Bỏ các câu về khả năng đổi tên hoặc cá nhân hóa trong hai phần mô tả này.
 - Dùng thư mục tạm để dựng ảnh. Lưu ảnh test vào `images/test/<phoi>-<kieu-in>-<ten-san-pham>/`, gồm ảnh đảo hai nửa, ảnh soi 100% và các phiên bản kiểm khi sửa. Chỉ lưu ảnh tham chiếu thật trong `images/anh-tham-chieu/`. Thư mục sản phẩm trong `images/output/` chỉ chứa mockup, file in đạt và nội dung đăng bán.
