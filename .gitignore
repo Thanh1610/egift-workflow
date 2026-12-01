@@ -2,3 +2,5 @@
 !/images/output/.gitkeep
 __pycache__/
 *.pyc
+/images/test/*
+!/images/test/.gitkeep

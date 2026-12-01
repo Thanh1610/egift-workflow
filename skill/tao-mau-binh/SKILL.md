@@ -14,7 +14,7 @@ description: Tạo mẫu bình giữ nhiệt Style 1 hoặc Style 2, gồm mocku
 - `images/output/` chứa một thư mục cho mỗi sản phẩm theo mẫu `<phoi>-<kieu-in>-<ten-san-pham>`. Dùng `style1` hoặc `style2` cho phôi, `360` cho kiểu quấn vô cực hoặc `2-mat` cho hai mặt riêng. Ví dụ `style1-360-xuan-sum-vay` và `style2-2-mat-an-nhien`. Viết tên thường, bỏ dấu và dùng gạch nối.
 - Mỗi bộ mới có khoảng ba mockup 1200 × 1200 px, ưu tiên ảnh tổng quan, góc trước và góc sau. Lưu file in PNG 300 ppi cạnh mockup và tạo một file `mo-ta-san-pham.txt` UTF-8 gồm tên sản phẩm, mô tả, tiêu đề SEO, mô tả SEO và đường dẫn SEO. Chỉ đưa thông số và tính năng có căn cứ vào nội dung đăng bán.
 - Trong mô tả sản phẩm, giải thích ý nghĩa họa tiết, thông điệp của mẫu và dịp tặng phù hợp. Viết mô tả SEO ngắn theo cùng ý. Bỏ các câu về khả năng đổi tên hoặc cá nhân hóa trong hai phần mô tả này.
-- Dùng thư mục tạm để dựng ảnh và kiểm mép. Chỉ chuyển ảnh đạt cùng nội dung đăng bán vào thư mục sản phẩm.
+- Dùng thư mục tạm để dựng ảnh. Lưu ảnh test vào `images/test/<phoi>-<kieu-in>-<ten-san-pham>/`, gồm ảnh đảo hai nửa, ảnh soi 100% và các phiên bản kiểm khi sửa. Chỉ lưu ảnh tham chiếu thật trong `images/anh-tham-chieu/`. Thư mục sản phẩm trong `images/output/` chỉ chứa mockup, file in đạt và nội dung đăng bán.
 
 ## Đầu vào và đầu ra
 
@@ -81,4 +81,4 @@ Trước khi test, dùng lệnh **`/goal`** hoặc công cụ **`create_goal`** 
 1. Đọc lại **PNG in vừa xuất**. Tạo ảnh kiểm bằng cách cắt dọc thẳng giữa ảnh và đặt nửa phải trước nửa trái để hai mép ngoài cũ gặp nhau ở giữa. Giữ nguyên chiều hai nửa. Dùng cách này cho cả hai phôi, kể cả Style 1 thân thuôn.
 2. Xem toàn ảnh đã đảo và soi ảnh cắt quanh đường ghép ở tỷ lệ 100%, từ trên xuống dưới. Kiểm sắc độ nền, hướng nét, độ liền của họa tiết, vệt dọc, chồng mờ, dấu đối xứng và chỗ gãy hình. Hai cột pixel ngoài cùng giống nhau là một phép kiểm kỹ thuật. Kết quả thị giác phải đạt riêng.
 3. Nếu còn dấu ghép, tự sửa cả vùng chuyển tiếp quanh đường nối. Vẽ lại hoặc cân màu vùng ghép tùy lỗi, giữ nguyên nội dung đã duyệt bên ngoài vùng chỉnh. Xuất lại PNG, tạo ảnh đảo mới từ đúng bản xuất và lặp lại bước soi. Tiếp tục Goal qua các vòng sửa.
-4. Chỉ hoàn tất Goal sau khi đã xem bằng mắt cả ảnh tổng thể và các vùng ghép ở 100% của **bản cuối**, xác nhận nền và họa tiết liền mạch, hai mép khớp pixel, đúng khổ chữ nhật và 300 ppi. Lưu ảnh kiểm cuối làm bằng chứng và phân biệt kết quả trên file với độ khít khi in trên phôi thật.
+4. Chỉ hoàn tất Goal sau khi đã xem bằng mắt cả ảnh tổng thể và các vùng ghép ở 100% của **bản cuối**, xác nhận nền và họa tiết liền mạch, hai mép khớp pixel, đúng khổ chữ nhật và 300 ppi. Lưu ảnh kiểm cuối trong thư mục test của sản phẩm làm bằng chứng và phân biệt kết quả trên file với độ khít khi in trên phôi thật.
