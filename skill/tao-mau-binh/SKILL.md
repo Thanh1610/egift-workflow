@@ -55,6 +55,12 @@ Nói rõ người dùng có thể trả lời một phần, nói **“bỏ qua�
 5. Với mẫu quấn 360° của Style 1 hoặc Style 2, chạy [Goal kiểm đường nối](#goal-kiểm-đường-nối-360) trên PNG xuất. Hoàn tất kiểm tra trước khi giao.
 6. Hiện mockup và từng PNG in trực tiếp trong chat, đính kèm ảnh kiểm nối nếu có. Nêu rõ số đo giả định, chỗ lệch thị giác và phần cần kiểm trên phôi thật.
 
+## Viết lời chúc cho thiết kế
+
+Với quote do AI viết, gắn một hình ảnh cụ thể trên bình với điều muốn nhắn gửi người nhận. Viết một câu trọn ý hoặc hai vế có liên hệ, chọn giọng hợp dịp tặng. Ví dụ, dùng cảnh mây qua đồi để nói về việc đi chậm và nghỉ khi mệt. Tiêu đề ngắn có thể đặt riêng phía trên lời chúc.
+
+Ưu tiên khoảng 12–24 từ cho quote in trên thân và ngắt thành 2–4 dòng theo cụm nghĩa. Nếu thiếu chỗ, viết gọn cả câu hoặc chỉnh bố cục để chữ vẫn đọc được. Với mẫu có QR, lời nhắn trong mã có thể dài hơn và hướng trực tiếp đến người nhận. Khi người dùng gửi quote nguyên văn hoặc chữ thư pháp gốc, giữ nội dung họ chọn.
+
 ## QR trên thiết kế có mã
 
 Đặt QR gọn ở mặt sau, trong vùng ít họa tiết, xa mép và mối nối. Bắt đầu khoảng 15 mm tính cả vùng trắng bao quanh đối với mẫu thử, rồi kiểm theo nội dung mã, vùng in và độ cong thực tế. Giữ tương phản rõ, vuông góc và vùng trắng bao quanh đủ rộng. Dùng mã thật từ đúng nội dung và hạn chế để nó lấn át lời chúc hoặc hình chính. Nếu quét PNG cuối chưa được, ưu tiên rút gọn nội dung khi có thể, chỉnh vị trí hoặc tăng kích thước vừa đủ. Đối chiếu nội dung giải mã và báo rõ nếu còn chờ thử quét trên bình.
