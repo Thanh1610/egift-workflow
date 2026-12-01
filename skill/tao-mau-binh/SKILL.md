@@ -20,7 +20,7 @@ description: Tạo mẫu bình giữ nhiệt Style 1 hoặc Style 2, gồm mocku
 
 Nhận ảnh khách, tên khách và phong cách thiết kế. Chọn thêm phôi Style 1 hoặc Style 2 và kiểu bố cục trước–sau hoặc vô cực 360°. QR và quote là hai tùy chọn độc lập. Quote có ba nguồn: AI viết theo chủ đề, người dùng cung cấp nguyên văn, hoặc ghép file chữ thư pháp gốc.
 
-Giao ảnh mẫu trên phôi 1200 × 1200 px và PNG in trải phẳng hình chữ nhật ở 300 ppi. Hai khổ in trong workflow là 26,5 × 15,5 cm (3130 × 1831 px) và 22 × 4 cm (2598 × 472 px). Áp dụng theo quy cách của đơn và ưu tiên khổ nhà sản xuất chỉ định. Sơ đồ không gán hai khổ này mặc định cho phôi hoặc kiểu bố cục nào.
+Giao ảnh mẫu trên phôi 1200 × 1200 px và PNG in trải phẳng hình chữ nhật ở 300 ppi. Khổ giao mặc định cho cả hai kiểu là 26,5 × 15,5 cm (3130 × 1831 px) và 22 × 4 cm (2598 × 472 px), trừ khi đơn có quy cách khác. Với mẫu hai mặt, PNG khổ chính phải có mặt trước và mặt sau đặt cạnh nhau theo đúng tỷ lệ, có khoảng cách rõ giữa hai vùng in. Hai PNG mặt rời có thể giao kèm. Dùng khổ nhỏ cho dải chi tiết đồng bộ hoặc nội dung riêng theo đơn, giữ nguyên bố cục và QR chính trên khổ lớn.
 
 ## Thực hiện
 
@@ -48,27 +48,16 @@ Nói rõ người dùng có thể trả lời một phần, nói **“bỏ qua�
 
 ### Tạo, kiểm và giao bộ sản phẩm
 
-### Hỏi đầu vào khi gọi skill
-
-Gộp các câu còn thiếu thành một tin nhắn rồi chờ người dùng trả lời trước khi dựng ảnh. Dùng dữ liệu đã có trong lệnh và ảnh đính kèm để điền trước. Nếu các trường đã đủ thì chạy ngay.
-
-1. Chọn phôi **Style 1** hay **Style 2**? Muốn phong cách hình ảnh nào, ví dụ thư pháp hoặc màu nước?
-2. Chọn **quấn 360°** hay **hai mặt riêng**?
-3. Làm mẫu cho dịp gì hoặc chủ đề gì?
-4. Tên khách là gì? Dùng ảnh khách nào? Có thể đính kèm hoặc chỉ đường dẫn trong workspace.
-5. Quote là gì? Có thể gửi nguyên văn, gửi chữ thư pháp gốc, nhờ AI viết hoặc chọn bỏ quote.
-6. Có QR không? Nếu có, gửi link hoặc nội dung cần mã hóa.
-
-Nói rõ người dùng có thể trả lời một phần, nói **“bỏ qua”** hoặc **“tự nghĩ hết”**. Khi họ chọn bỏ qua, tự quyết các trường trống và nêu ngắn các lựa chọn đã dùng. Nếu thiếu tên hoặc ảnh, dùng tên và chân dung hư cấu cho mẫu minh họa. Nếu chọn QR cho mẫu minh họa, dùng lời chúc tự viết làm nội dung thay vì tự đặt địa chỉ web. Tôn trọng lựa chọn bỏ quote hoặc QR.
-
-### Tạo, kiểm và giao bộ sản phẩm
-
 1. Xác định phôi, kiểu in và nội dung đơn. Lấy tên, ảnh, style, quote và QR từ yêu cầu. Quote và QR có thể bỏ trống. Với đơn làm mẫu, được tự nghĩ tên, chân dung và lời chúc. Dùng nguyên văn nội dung khách cung cấp và giữ chữ thư pháp gốc nếu có.
-2. Dàn ảnh phẳng trước. Có thể dùng ImageGen cho tranh, chân dung và bối cảnh. Đặt tên, quote và QR thành lớp kiểm soát được để giữ đúng dấu tiếng Việt và nội dung. Với 360°, đặt mặt trước và sau cách nhau nửa vòng, giữ điểm nối ngoài chữ, chân dung và QR. Với hai mặt riêng, tạo hai ảnh riêng ngay từ bước thiết kế.
-3. Dựng mockup từ cùng thiết kế, hiện trước và sau, đúng hình phôi. Chọn bối cảnh theo chủ đề. Với mẫu phủ thân, nền và họa tiết lên sát vùng in, tránh viền thừa trên dưới. Dùng ảnh phôi do người dùng cung cấp khi có. Với Style 1, họa tiết dừng ở đường ráp thân–đế. Giữ nắp và đế là các bộ phận màu trơn theo phôi và chỉ đổi màu trơn khi mẫu yêu cầu.
+2. Tạo **ảnh bình thiết kế trước** trên đúng phôi gốc. Dàn tên, chân dung, quote và họa tiết theo diện tích nhìn thấy trên mỗi mặt. Kiểm để các chi tiết chính hiện trọn, với khoảng thở hai bên. Với Style 1, họa tiết dừng ở đường ráp thân–đế. Nắp và đế dùng màu trơn theo phôi.
+3. Dùng ảnh bình thiết kế đã chốt làm tham chiếu để dựng mockup tổng quan, trước và sau. Chỉ đổi góc nhìn, ánh sáng và bối cảnh. Giữ vị trí, tỷ lệ và nội dung họa tiết. Tránh cách lấy ảnh mockup hoặc một ảnh rộng rồi cắt, kéo giãn hay ép họa tiết lên phôi. Dựng riêng PNG in phẳng từ thiết kế đã chốt và so với ảnh bình theo từng mặt. Với 360°, bố trí hai mặt đối diện nhau và để mối nối ngoài chữ, chân dung và QR. Với hai mặt riêng, dàn hai PNG độc lập. Đặt chữ và QR thành lớp có thể kiểm tra chính xác.
 4. So mockup với ảnh phôi trước khi xuất. Đối chiếu tỷ lệ chiều cao tổng thể so với bề ngang lớn nhất của bình (bỏ quai), độ thuôn và tỷ lệ nắp, thân, đế. Với Style 1, lấy dáng trong ảnh đã duyệt tại ../../images/anh-tham-chieu/style1-ty-le-da-duyet.png làm chuẩn. Khi nhìn thẳng, chiều cao từ đỉnh nắp đến đáy khoảng 2,4 lần bề ngang lớn nhất của nắp, bỏ quai. Ưu tiên tỷ lệ nhìn thấy trong ảnh tham chiếu do người dùng duyệt cho mẫu đang làm. Xuất mockup 1200 × 1200 px và PNG in hình chữ nhật đủ bốn góc ở 300 ppi. Nhà sản xuất quyết định việc cắt. Kiểm lại bố cục, chữ và QR bằng bản xuất. Nếu có QR mà chưa thử quét, ghi rõ. Với 360°, xem ảnh cắt dọc thẳng, đổi chỗ hai nửa và kiểm vùng quanh mối nối, kể cả họa tiết chồng mờ hoặc đổi hướng. Sửa ảnh thiết kế nếu nhìn thấy chuyển tiếp gắt.
 5. Với mẫu quấn 360° của Style 1 hoặc Style 2, chạy [Goal kiểm đường nối](#goal-kiểm-đường-nối-360) trên PNG xuất. Hoàn tất kiểm tra trước khi giao.
 6. Hiện mockup và từng PNG in trực tiếp trong chat, đính kèm ảnh kiểm nối nếu có. Nêu rõ số đo giả định, chỗ lệch thị giác và phần cần kiểm trên phôi thật.
+
+## QR trên thiết kế có mã
+
+Đặt QR gọn ở mặt sau, trong vùng ít họa tiết, xa mép và mối nối. Bắt đầu khoảng 15 mm tính cả vùng trắng bao quanh đối với mẫu thử, rồi kiểm theo nội dung mã, vùng in và độ cong thực tế. Giữ tương phản rõ, vuông góc và vùng trắng bao quanh đủ rộng. Dùng mã thật từ đúng nội dung và hạn chế để nó lấn át lời chúc hoặc hình chính. Nếu quét PNG cuối chưa được, ưu tiên rút gọn nội dung khi có thể, chỉnh vị trí hoặc tăng kích thước vừa đủ. Đối chiếu nội dung giải mã và báo rõ nếu còn chờ thử quét trên bình.
 
 ## Goal kiểm đường nối 360°
 

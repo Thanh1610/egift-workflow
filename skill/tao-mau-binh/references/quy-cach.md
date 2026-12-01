@@ -7,7 +7,7 @@
 
 Thông số mặc định là số đo thử. Ưu tiên khổ chữ nhật nhà sản xuất chốt cho đơn. File giao là PNG chữ nhật đủ bốn góc. Nhà sản xuất quyết định việc bù thuôn, chừa mí và cắt.
 
-Kiểu hai mặt nhận hai vùng in độc lập. Truyền chiều ngang và cao cho từng mặt. Ví dụ thử trước đây dùng 265 × 155 mm cho mặt trước và 220 × 40 mm cho mặt sau. Chỉ dùng cặp này khi áp dụng cho đơn đang làm.
+Khổ giao mặc định là 265 × 155 mm và 220 × 40 mm, PNG 300 ppi. Với kiểu hai mặt, truyền kích thước cho từng vùng in độc lập rồi đặt cả hai vùng vào một PNG khổ chính theo đúng tỷ lệ, giữ khoảng cách giữa hai mặt. Giao khổ nhỏ như dải chi tiết đồng bộ hoặc theo nội dung đơn. Kích thước hai vùng trên tờ in là thông số riêng, ưu tiên số đo xưởng đã chốt.
 
 ## Chạy script
 
